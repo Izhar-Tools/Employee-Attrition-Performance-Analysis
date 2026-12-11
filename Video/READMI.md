@@ -3,7 +3,7 @@
 
 ## Employee Attrition and Performance Analysis
 
-**Presented by:** Izhar Khan  
+**Presented by:** Khan Izhar Iftekhar
 **Project Provider:** TCS iON  
 **Tool Used:** Microsoft Power BI  
 **Video Duration:** 4–5 minutes
@@ -30,4 +30,4 @@ The video is hosted on Google Drive.
 
 ## Author
 
-Izhar Khan
+Khan Izhar Iftekhar
